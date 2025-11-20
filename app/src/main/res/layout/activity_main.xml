@@ -1,0 +1,196 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/unnamed"
+    android:gravity="center"
+
+    android:orientation="vertical">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GDG"
+        android:textColor="@color/white"
+        android:textSize="30dp"
+        android:textStyle="bold|italic">
+
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="IIIT LUCKNOW GDG APP"
+        android:textColor="@color/white"
+        android:textSize="25dp">
+
+    </TextView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="329dp"
+        android:layout_height="480dp"
+        android:alpha="0.99"
+        android:background="@color/white"
+        app:cardBackgroundColor="#81322A37"
+        app:cardCornerRadius="25dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-condensed-light"
+                android:text="CREATE ACCOUNT!"
+                android:textColor="@color/white"
+                android:textSize="25sp"
+                android:textStyle="bold|italic"></TextView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:text="GET STARTED WITH US!"
+                android:textColor="@color/white"
+                android:textSize="15dp"
+                android:textStyle="italic"></TextView>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="250dp"
+                android:layout_height="40dp"
+                android:layout_marginLeft="0dp"
+                android:background="@drawable/rounded_btn"
+                android:drawableStart="@drawable/baseline_person_24"
+                android:drawablePadding="10dp"
+                android:fontFamily="sans-serif-condensed"
+                android:hint="Full Name"
+
+
+                android:textSize="20sp"></com.google.android.material.textfield.TextInputEditText>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="250dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="25dp"
+
+                android:background="@drawable/rounded_btn"
+                android:drawableStart="@drawable/baseline_password_24"
+                android:drawablePadding="10dp
+"
+                android:fontFamily="sans-serif-condensed"
+                android:hint="Password"
+                android:textColor="#181717"
+                android:textSize="20sp"
+                android:inputType="textPassword"></com.google.android.material.textfield.TextInputEditText>
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="250dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/rounded_btn"
+                android:drawableStart="@drawable/baseline_password_24"
+                android:drawablePadding="10dp"
+                android:hint="Confirm Password"
+                android:inputType="textPassword">
+
+            </com.google.android.material.textfield.TextInputEditText>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn1"
+                android:layout_width="190dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/roundimagebtn"
+
+
+                android:text="UPDATE PROFILE"
+                android:textColor="#090909"
+                android:textSize="17dp"
+                android:textStyle="italic"
+
+                app:backgroundTint="@null"
+                app:cornerRadius="60dp">
+
+            </com.google.android.material.button.MaterialButton>
+
+            <TextView
+                android:layout_width="200sp"
+                android:layout_height="30sp"
+                android:layout_marginTop="20sp"
+                android:text="-----or-----"
+                android:textAlignment="center"
+                android:textColor="#5D5252"
+                android:textSize="25sp"></TextView>
+
+            <LinearLayout
+                android:layout_width="200dp"
+                android:layout_height="50dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingBottom="0dp">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/_023_facebook_icon"></ImageView>
+
+                <ImageView
+                    android:layout_width="60dp"
+                    android:layout_height="70dp"
+                    android:paddingLeft="20dp"
+                    android:src="@drawable/google_icon_logo_svgrepo_com"></ImageView>
+
+                <ImageView
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:layout_marginLeft="20dp"
+                    android:alpha="1"
+                    android:src="@drawable/twitter_3_logo_svgrepo_com"></ImageView>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="300dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="200dp"
+                    android:layout_height="40dp"
+                    android:paddingVertical="10dp"
+                    android:paddingLeft="10dp"
+                    android:paddingTop="0dp"
+                    android:text="Already Have an Account"
+                    android:textAlignment="viewStart"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"></TextView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/signin"
+                    android:layout_width="90dp"
+                    android:layout_height="40dp"
+                    android:backgroundTint="@color/white"
+                    android:text="Sign-in"
+                    android:textColor="@color/black"
+                    android:textSize="10dp">
+
+                </com.google.android.material.button.MaterialButton>
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
